@@ -2,6 +2,7 @@ import { gql } from "@apollo/client";
 import "./App.css";
 import { useQuery } from "@apollo/client/react";
 import Country from "./components/Country";
+import AddUserForm from "./components/AddUserForm";
 
 const GET_COUNTRIES = gql`
   query {
@@ -32,6 +33,12 @@ function App() {
       <div>
         <p>Country</p>
         <Country code="AE" />
+      </div>
+      <div>
+        <p>Add User</p>
+        <div>
+          <AddUserForm />
+        </div>
       </div>
     </ul>
   );
